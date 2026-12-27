@@ -1,0 +1,15 @@
+{
+    "strategy": "article",
+    "k": 3,
+    "threshold": 0.3,
+    "correct_answers": 19,
+    "wrong_answers": 0,
+    "over_refusals": 11,
+    "correct_refusals": 10,
+    "hallucinations": 0,
+    "total_correct": 29,
+    "hit_at_1_article": 0.7,
+    "hit_at_1_window": 0.7333,
+    "chunks_article": 16,
+    "chunks_window": 44
+}
