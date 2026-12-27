@@ -1,0 +1,8 @@
+.env
+data/care.db
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+__pycache__/
+*.pyc
